@@ -1,0 +1,6 @@
+{
+  "name": "PLANIT Caterers, Decorators & Event Solution",
+  "description": "Event planning, luxury wedding decorations, catering, and complete event solutions in North Karachi, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
